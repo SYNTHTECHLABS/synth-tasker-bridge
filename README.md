@@ -1,0 +1,30 @@
+# SYNTH.TASKER BRIDGE
+> Part of **SYNTH.UNIVERSE** · Status: **BETA** — not yet device-tested; screenshots to follow.
+
+Local bridge between Android/Tasker and the SYNTH services. Sends targeted Android broadcasts
+(`am broadcast -a <action> …`) and lists the Tasker import folder (read-only).
+
+**Tasker is required.** [Tasker](https://tasker.joaoapps.com/) is a separate, paid third-party
+Android automation app. Without Tasker installed on the device this bridge has nothing to talk to
+and is useless on its own.
+
+See [docs/TASKER-SETUP.md](docs/TASKER-SETUP.md) for how to set up Tasker.
+
+```bash
+bash install.sh && synth-tasker-bridge start   # then open http://127.0.0.1:4913/ in a browser for setup
+```
+
+## Features
+- **Send signal:** `POST /api/v1/signal {action, extras?}` → `am broadcast` via argv spawn (no shell).
+  The action must match an allowed prefix (default `de.synth.claude.`), otherwise `400`.
+- **History:** `GET /api/v1/signals` — ring buffer of the most recently sent signals (action, extras, ts, exitCode).
+- **Inbox:** `GET /api/v1/inbox` — read-only listing of the import folder (name, size, mtime).
+- **Config:** `GET/POST /api/v1/config` for `{ importDir, allowedPrefixes }`.
+
+## CLI
+`synth-tasker-bridge {start|stop|restart|status|doctor|logs}`
+
+## Test
+`bash tests/smoke.sh` (uses a fake `am` on the PATH, needs no real device).
+
+See BLUEPRINT.md, SECURITY.md. License: pending.

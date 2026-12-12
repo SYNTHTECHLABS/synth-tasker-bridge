@@ -1,0 +1,15 @@
+SYNTH.TASKER BRIDGE
+Copyright 2026 SYNTH
+
+This product is part of the SYNTH.UNIVERSE project
+("Build your own mobile infrastructure").
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This software contains no third-party runtime dependencies
+(pure Node.js standard library). It invokes the external Android
+program `am` (activity manager) via `am broadcast` to send
+intents that the user's own Tasker app can receive. Neither `am`
+nor Tasker is bundled, and both remain under their own licenses.
+Tasker is a separate paid third-party app and is REQUIRED to make
+use of this bridge. See THIRD_PARTY_NOTICES.md.

@@ -1,0 +1,17 @@
+schema: 1
+id: tasker-bridge
+name: SYNTH.TASKER BRIDGE
+version: 0.1.0
+category: infrastructure
+runtime: termux
+standalone: true
+summary: Bridge between Android/Tasker and the SYNTH services — sends allowlisted Android broadcasts (am, argv only) and lists an import folder read-only. Requires the user's own Tasker app.
+web: { bind: 127.0.0.1, default_port: 4913, health_path: /api/v1/health }
+dependencies:
+  node: ">=18"
+  npm_packages: []
+  external:
+    - { name: am, note: "Android activity manager; used for am broadcast (argv only, no shell)" }
+    - { name: tasker, note: "REQUIRED, the user's own paid third-party app; receives the broadcasts and/or drops files in the import folder" }
+permissions: { android_storage: optional, root: false }
+release: { status: beta, visibility: private, license: Apache-2.0 }
