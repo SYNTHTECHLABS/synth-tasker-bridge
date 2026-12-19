@@ -1,5 +1,5 @@
 # SYNTH.TASKER BRIDGE
-> Part of **SYNTH.UNIVERSE** · Status: **BETA** — not yet device-tested; screenshots to follow.
+> Part of **SYNTH.UNIVERSE** · Status: **BETA** — installed and set up through the SYNTH.CONTROL launcher on a Galaxy Fold 7 (Termux, Node 24); config, signal log and import-folder listing work. Sending broadcasts to Tasker has been verified by the automated smoke test only. Screenshots to follow.
 
 Local bridge between Android/Tasker and the SYNTH services. Sends targeted Android broadcasts
 (`am broadcast -a <action> …`) and lists the Tasker import folder (read-only).

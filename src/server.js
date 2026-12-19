@@ -19,7 +19,7 @@ const path = require('path');
 const { spawn } = require('child_process');
 const kit = require('./synth-kit');
 
-const app = kit.create({ slug: 'tasker-bridge', name: 'SYNTH.TASKER BRIDGE', version: '0.1.0', defaultPort: 4913, webDir: path.join(__dirname, '..', 'web') });
+const app = kit.create({ slug: 'tasker-bridge', name: 'SYNTH.TASKER BRIDGE', version: '0.1.1', defaultPort: 4913, webDir: path.join(__dirname, '..', 'web') });
 
 const DEFAULT_IMPORT_DIR = '/sdcard/Download/SynthOS (Claude Code)/';
 const DEFAULT_PREFIXES = ['de.synth.claude.'];
