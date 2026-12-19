@@ -2,7 +2,7 @@
 
 # SYNTH.TASKER BRIDGE
 
-**Project page:** [synthtechlabs.github.io/projects/tasker-bridge](https://synthtechlabs.github.io/projects/tasker-bridge/) · **All SYNTH.UNIVERSE tools:** [synthtechlabs.github.io](https://synthtechlabs.github.io/)
+**Project page:** [synthtechlabs.github.io/projects/tasker-bridge](https://synthtechlabs.github.io/projects/tasker-bridge/) · **All SYNTH.UNIVERSE tools:** [synthtechlabs.github.io](https://synthtechlabs.github.io/) · **Help:** [support](https://synthtechlabs.github.io/support/)
 > Part of **SYNTH.UNIVERSE** · Status: **BETA** — installed and set up through the SYNTH.CONTROL launcher on a Galaxy Fold 7 (Termux, Node 24); config, signal log and import-folder listing work. Sending broadcasts to Tasker has been verified by the automated smoke test only. Screenshots to follow.
 
 Local bridge between Android/Tasker and the SYNTH services. Sends targeted Android broadcasts
@@ -32,3 +32,15 @@ bash install.sh && synth-tasker-bridge start   # then open http://127.0.0.1:4913
 `bash tests/smoke.sh` (uses a fake `am` on the PATH, needs no real device).
 
 See BLUEPRINT.md, SECURITY.md. License: pending.
+
+<!-- credits -->
+## Credits
+
+SYNTH.TASKER BRIDGE builds on the work of these projects. Thank you!
+
+- [Tasker](https://tasker.joaoapps.com/) — João Dias (joaomgcd)
+- [Termux](https://termux.dev/) — Termux contributors
+- [Node.js](https://nodejs.org/) — OpenJS Foundation
+
+All credits: [synthtechlabs.github.io/credits/](https://synthtechlabs.github.io/credits/). Names and logos belong to their owners; this project is independent and not affiliated with them.
+<!-- /credits -->
