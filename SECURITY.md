@@ -1,7 +1,5 @@
 # SECURITY — SYNTH.TASKER BRIDGE
 
-**Status: ALPHA — testing open.**
-
 ## Threat model
 The app can trigger Android broadcasts — an outward-acting action. It is therefore narrowly scoped
 and gated by default.
@@ -26,6 +24,6 @@ and gated by default.
 ## Residual risks / notes
 - Whoever holds the local token can send any allowlist-conforming signal. Keep prefixes narrow.
 - A too-broad prefix (e.g. empty or `de.`) would defeat the protection — set it deliberately.
-- No full device test with real Tasker yet (hence ALPHA).
+- No full device test with real Tasker yet.
 
 Reporting security issues: internally within the SYNTH.UNIVERSE context.
