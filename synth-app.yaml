@@ -14,4 +14,4 @@ dependencies:
     - { name: am, note: "Android activity manager; used for am broadcast (argv only, no shell)" }
     - { name: tasker, note: "REQUIRED, the user's own paid third-party app; receives the broadcasts and/or drops files in the import folder" }
 permissions: { android_storage: optional, root: false }
-release: { status: beta, visibility: private, license: Apache-2.0 }
+release: { status: alpha, visibility: private, license: Apache-2.0 }

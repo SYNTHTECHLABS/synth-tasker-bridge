@@ -1,6 +1,6 @@
 # BLUEPRINT — SYNTH.TASKER BRIDGE
 
-**Status: BETA — testing open.** Smoke-tested on Termux (fake `am`); an end-to-end test with real
+**Status: ALPHA — testing open.** Smoke-tested on Termux (fake `am`); an end-to-end test with real
 Tasker on the device is still pending.
 
 ## Purpose
